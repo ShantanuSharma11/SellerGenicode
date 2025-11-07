@@ -4,6 +4,8 @@
     flex-direction: row;
     justify-content: space-between;
 }
+
+
 .rightcontent
 {
     display: flex;
@@ -48,4 +50,9 @@
     border:none;
     background-color: white;
 
+}
+.active-link {
+  background-color: red;
+  font-weight: bold;
+  border-bottom: 2px solid red;
 }

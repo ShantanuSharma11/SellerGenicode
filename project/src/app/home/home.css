@@ -32,21 +32,22 @@
 
 }
 
-.sponsorship-card .row .col {
+.sponsorship-card .row div {
     border-right: 1px solid black;
     border-bottom: 1px solid black;
+     height: 200px;
 }
 
 .sponserbox {
-    position: absolute;
-    background: linear-gradient(to right, #ff7b00, #ff3300);
-    color: black;
-    border-radius: 10px;
-    padding: 5px;
-    left: 40%;
-    top: -15px;
-    color: white;
+  position: absolute;
+  background: linear-gradient(to right, #ff7b00, #ff3300);
+  color: white;
+  border-radius: 10px;
+  padding: 5px;
+  top: -15px;
 
+  left: 50%;
+  transform: translateX(-50%);
 }
 
 .sponserboxright {
@@ -66,3 +67,39 @@
     margin:5px;
     
 } 
+
+ @media (min-width: 992px) {  /* large screen and above */
+    .col-lg-5th {
+      flex: 0 0 20%;
+      max-width: 20%;
+    }
+  }
+
+  @media(max-width:992px)
+{
+    .border1
+    {
+        border-left: 1px solid black;
+        border-right: 1px solid black;
+        border-bottom: 1px solid black;
+    }
+    .border2
+    {
+        border-left: 1px solid black;
+    }
+    .sponserboxright
+  {
+    display: none;
+  }
+}
+@media (max-width: 770px) {
+  .border3 {
+    border-right: none !important;
+  }
+  .border4
+  {
+    border-left: none !important ;
+  }
+}
+
+  
