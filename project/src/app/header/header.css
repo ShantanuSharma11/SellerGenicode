@@ -13,20 +13,20 @@
 }
 .img1 img
 {
-    height: 40px;
-    width: 100px;
+    height: 60px;
+    width: 150px;
 }
 .img2 img 
 {
-    height: 30px;
-    width: 100px;
+    height: 45px;
+    width: 150px;
 }
 .rightcontent 
 {
     margin:30px;
 }
 .rightcontent span {
-  height: 30px;
+  height: 60px;
   width: 0px;
   border: 1px solid black;
   display: inline-block;
@@ -42,7 +42,7 @@
 }
 
 .btn1 {
-    width: 100px;
+    width: 140px;
     height: 36px;
     border-top-left-radius: 10px;
     border-top-right-radius: 10px;
@@ -52,7 +52,27 @@
 
 }
 .active-link {
-  background-color: red;
+  background-color: #C1206A;
   font-weight: bold;
-  border-bottom: 2px solid red;
+  border-bottom: 2px solid #C1206A;
+  color:white
+}
+@media(max-width:530px)
+{
+    .rightcontent
+    {
+        display: flex;
+        flex-direction: column;
+
+    }
+    .rightcontent .img1
+    {
+       margin-bottom: 10px;
+
+    }
+    .rightcontent span
+    {
+        display: none;
+
+    }
 }
