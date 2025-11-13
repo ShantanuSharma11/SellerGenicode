@@ -14,16 +14,26 @@
 .img1 img
 {
     height: 60px;
-    width: 150px;
+    /* width: 150px; */
 }
 .img2 img 
 {
     height: 45px;
-    width: 150px;
+    /* width: 150px; */
 }
 .rightcontent 
 {
-    margin:30px;
+    margin:20px;
+}
+.rightcontent .img1
+{
+    margin-top:10px;
+
+}
+.rightcontent .img2
+{
+    margin-top:10px;
+    
 }
 .rightcontent span {
   height: 60px;
@@ -37,8 +47,7 @@
 .buttons {
     display: flex;
     gap: 5px;
-    margin-top: 20px;
-    margin-left: 23px;
+    margin:0px 20px;
 }
 
 .btn1 {
@@ -57,7 +66,7 @@
   border-bottom: 2px solid #C1206A;
   color:white
 }
-@media(max-width:530px)
+@media(max-width:790px)
 {
     .rightcontent
     {
@@ -65,14 +74,31 @@
         flex-direction: column;
 
     }
-    .rightcontent .img1
-    {
-       margin-bottom: 10px;
 
-    }
+    
     .rightcontent span
     {
         display: none;
 
     }
+
+}
+@media(max-width:530px)
+{
+   .btn1
+   {
+        width: 100px;
+    padding: 0px !important;
+   }
+   .content h4
+   {
+    font-size: 18px;
+   }
+   .rightcontent
+   {
+    margin: 6px !important;
+   }
+   
+
+
 }

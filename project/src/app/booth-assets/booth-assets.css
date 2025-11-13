@@ -38,10 +38,10 @@
 }
 .form-section {
  
-  padding: 40px;
+  /* padding: 40px;
   border-radius: 15px;
   max-width: 1100px;
-  margin: auto;
+  margin: auto; */
 }
 .form-control
 {
@@ -116,4 +116,43 @@
   width: 18px;
   height: 18px;
   z-index: 1;
+}
+
+@media (max-width: 600px) {
+  .d-flex.align-items-center {
+    flex-direction: column !important;
+    align-items: flex-start !important; /* optional: label & input align left */
+  }
+
+  .d-flex.align-items-center label {
+    width: 100% !important; /* make label full width on mobile */
+    margin-bottom: 8px; /* spacing between label and input */
+  }
+
+  .d-flex.align-items-center input {
+    width: 100% !important; /* input full width */
+  }
+
+
+  /* Target all your horizontal form rows */
+  .d-flex.mb-3,
+  .d-flex.mb-4 {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+  }
+
+  /* Make label take full width */
+  .d-flex.mb-3 label,
+  .d-flex.mb-4 label {
+    width: 100% !important;
+    margin-bottom: 8px !important;
+  }
+
+  /* Make upload box / input full width */
+  .d-flex.mb-3 .upload-box,
+  .d-flex.mb-4 .upload-box,
+  .d-flex.mb-3 input,
+  .d-flex.mb-4 input {
+    width: 100% !important;
+  }
 }

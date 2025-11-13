@@ -13,4 +13,5 @@ previous()
 {
   this.router.navigate(['/kyc']);
 }
+
 }

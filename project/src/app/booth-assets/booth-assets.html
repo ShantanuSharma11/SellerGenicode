@@ -1,14 +1,10 @@
-<div class="kyc">
+<div class="kyc px-5">
     <app-header></app-header>
     <div class="kyccomponent mx-4 px-4 py-4">
         <div class="amountstatus " style="font-size: 20px;">
             <p> Kindly Submit the details by <small style="color:#C1206A;">November 30</small></p>
         </div>
-
-
-        <div class="form-section ">
-
-
+        <div class="form-section p-4">
             <div class="row">
                 <!-- LEFT COLUMN -->
                 <div class="col-md-6 pe-md-4">
@@ -47,7 +43,7 @@
                                 (Qty 4 - .psd / .ai / .eps format / 72 dpi
                                 1*2)</small>
                         </label>
-                       <div class="upload-box position-relative w-100">
+                        <div class="upload-box position-relative w-100">
                             <input type="file" id="tvCreative" class="upload-input" />
                             <span class="placeholder-text">Upload</span>
                             <img src="../../assets/images/Path 748.png" alt="upload" class="upload-icon">
@@ -80,8 +76,8 @@
                             <br>
                             <small class="text-muted">(.mp4 format, up to 500 MB file size 9*16 Vertical)</small>
                         </label>
-                        <div class="upload-box position-relative w-100">
-                            <input type="file" id="tvCreative" class="upload-input" />
+                        <div class="upload-box position-relative w-100" data-toggle="modal" data-target="#myModal">
+                            <!-- <input type="file" id="tvCreative" class="upload-input" /> -->
                             <span class="placeholder-text">Upload</span>
                             <img src="../../assets/images/Path 748.png" alt="upload" class="upload-icon">
                         </div>
@@ -105,19 +101,39 @@
                     </div>
                 </div>
             </div>
+            <div class="modal fade" id="myModal" role="dialog">
+                <div class="modal-dialog">
 
-            <!-- Buttons -->
-            <div class="mt-4 text-center ">
-                <button class="btn btn-custom btn-save mx-2" style="width: 100px;
-    height: 40px; border-radius: 10px; ">Save</button>
-                <button class="btn btn-custom btn-back mx-2" style="width: 100px;
-    height: 40px; border-radius: 10px; "(click)="previous()">Back</button>
-                <button class="btn btn-custom btn-next mx-2" style="width: 100px;
-    height: 40px; border-radius: 10px;">Submit</button>
+                    <!-- Modal content-->
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <button type="button" class="close" data-dismiss="modal">&times;</button>
+                            <h4 class="modal-title">Modal Header</h4>
+                        </div>
+                        <div class="modal-body">
+                            <p>Some text in the modal.</p>
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+                        </div>
+                    </div>
+
+                </div>
             </div>
 
+            <!-- Buttons -->
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="mt-4 text-center ">
+                        <button class="btn btn-custom btn-save mx-2" style="width: 100px;
+    height: 40px; border-radius: 10px; ">Save</button>
+                        <button class="btn btn-custom btn-back mx-2" style="width: 100px;
+    height: 40px; border-radius: 10px; " (click)="previous()">Back</button>
+                        <button class="btn btn-custom btn-next mx-2" style="width: 100px;
+    height: 40px; border-radius: 10px;">Submit</button>
+                    </div>
+                </div>
+            </div>
             <small class="mt-3 d-block">*Indicates a required field</small>
         </div>
-
-
     </div>

@@ -9,7 +9,10 @@
 
 
 }
-
+.heading
+{
+  padding-top:30px;
+}
 
 .imgclass img
    {
@@ -23,6 +26,7 @@
 
 .sponsorship {
     background-color: #8ec5fc;
+    margin:0px 20px;
 
 }
 
