@@ -156,3 +156,10 @@
     width: 100% !important;
   }
 }
+@media(max-width:578px)
+{
+  .amountstatus p
+  {
+    font-size: 15px;
+  }
+}
